@@ -1,0 +1,9 @@
+version: 1
+summary: "Arc, a Rust project for encrypted storage and sync: its code and design."
+not_for: "Other Rust projects, or backups of the machine."
+examples:
+  - "Arc's sync should resume after a dropped connection."
+  - "Rotate the encryption key format in Arc."
+boundary:
+  disclosure:
+    up: claims
