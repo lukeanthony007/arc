@@ -1,0 +1,22 @@
+# Where this repository's Rust modules, tests, and design docs live. Animus reads these with no model.
+- kind: file
+  from: { files: "src/*.rs" }
+  fields:
+    tail: { from: path, match: "(src/[^/]+\\.rs)$" }
+  id: path
+  aliases: [tail]
+- kind: test
+  from: { files: "tests/*.rs" }
+  fields:
+    tail: { from: path, match: "(tests/[^/]+\\.rs)$" }
+    subject: { from: stem, match: "^([a-z0-9]+_[a-z0-9_]+)$" }
+  id: path
+  aliases: [tail, subject]
+- kind: doc
+  from: { files: "docs/*.md" }
+  fields:
+    slug: { from: stem, match: "^(.+-.+)$" }
+  id: name
+  aliases: [slug]
+  attributes: [title]
+  skip_without: title
