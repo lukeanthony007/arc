@@ -7,3 +7,6 @@ examples:
 boundary:
   disclosure:
     up: claims
+aim:
+  text: "Encrypted storage and sync in Rust that I can trust with my files"
+  at: "2026-12-05T13:19:31.729Z"
